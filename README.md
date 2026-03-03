@@ -25,9 +25,3 @@ The project follows a modular "separation of concerns" architecture for maintain
 **Backend**: Organized into Controllers, Services, Models (Mongoose), Routes, and Types (TypeScript interfaces)
 **Frontend**: Built with reusable React components such as `ProductCard`, `AddToCart`, and dedicated layouts for categories and user sessions.
 
-
-
-
-
-* 
-**Ahmed Sherif**
